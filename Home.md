@@ -4,6 +4,4 @@
 * [Tests](https://github.com/Vaaaaalentin/OC-projet-8/wiki/Tests)
 * [Audit]()
 * [Fonctionnement de l'application](https://github.com/Vaaaaalentin/OC-projet-8/wiki/Fonctionnement-de-l'application)
-
-## Lien externe
 * [Documentation technique](https://vaaaaalentin.github.io/OC-projet-8/docs/)
