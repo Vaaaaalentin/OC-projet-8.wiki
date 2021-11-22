@@ -1,9 +1,9 @@
 
 ### Rapports d'analyse Todos et Todolist via Lighthouse
 
-[Rapport d'analyse Lighthouse de notre application](https://vaaaaalentin.github.io/OC-projet-8/docs/lighthouse_reports/todos_desktop.html){:target="_blank"}
+<a href="https://vaaaaalentin.github.io/OC-projet-8/docs/lighthouse_reports/todos_desktop.html" target="_blank">Rapport d'analyse Lighthouse de notre application</a>
 
-[Rapport d'analyse Lighthouse de Todolist](https://vaaaaalentin.github.io/OC-projet-8/docs/lighthouse_reports/todolistme_desktop.html){:target="_blank"}
+<a href="https://vaaaaalentin.github.io/OC-projet-8/docs/lighthouse_reports/todolistme_desktop.html" target="_blank">Rapport d'analyse Lighthouse de Todolist</a>
 
 ### Analyse via l'outil *Réseau* de *Firefox*
 
@@ -31,8 +31,6 @@ Todolist est globalement plus lent que notre application
  - Todolist propose plus de fonctionnalités que notre application, ce qui complexifie le DOM (augmentant son temps de génération), et nécessite le chargement de plus de scipts:
 	 - tous les scripts ne sont pas minifiés
 	 - tous les scripts ne sont pas mis en caches
-
-Pubs, bcp d'images (changement format + essayer d'en mettre plus en cache), bcp de scripts (compresser scripts + mise en cache)
 
 #### Todos
 Étant plus simple, notre application nécessite bien moins de fichiers et son DOM est donc moins complexe a générer. De plus, elle ne comporte aucune image.
