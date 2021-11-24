@@ -1,9 +1,9 @@
 
 ### Rapports d'analyse Todos et Todolist via Lighthouse
 
-<a href="https://vaaaaalentin.github.io/OC-projet-8/docs/lighthouse_reports/todos_desktop.html" target="_blank">Rapport d'analyse Lighthouse de notre application</a>
+[Rapport d'analyse Lighthouse de notre application](https://vaaaaalentin.github.io/OC-projet-8/docs/lighthouse_reports/todos_desktop.html)
 
-<a href="https://vaaaaalentin.github.io/OC-projet-8/docs/lighthouse_reports/todolistme_desktop.html" target="_blank">Rapport d'analyse Lighthouse de Todolist</a>
+[Rapport d'analyse Lighthouse de Todolist](https://vaaaaalentin.github.io/OC-projet-8/docs/lighthouse_reports/todolistme_desktop.html)
 
 ### Analyse via l'outil *Réseau* de *Firefox*
 
