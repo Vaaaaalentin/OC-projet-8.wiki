@@ -7,32 +7,58 @@
 
 ### Analyse via l'outil *Réseau* de *Firefox*
 
-| Donnée | Todos | Todolist |
-| --- | --- | --- |
-| Nombre de requêtes |13|93|
-| Poids total |64.40Ko|3.06Mo|
-| Poids transféré |34.91Ko|1.20Mo|
-| Temps chargement DOM |378ms|1.65s|
-| Temps total chargement |1.03s|4.92s|
+| Donnée | 1 | 2 | 3 | 4 | 5 |
+| --- | --- | --- | --- | --- | --- |
+| Nombre de requêtes |13|13|13|13|13|
+| Poids total |64.40Ko|64.40Ko|64.40Ko|64.40Ko|64.40Ko|
+| Poids transféré |34.91Ko|34.98Ko|34.99Ko|34.99Ko|34.99Ko|
+| Temps chargement DOM |378ms|288ms|733ms|228ms|191ms|
+| Temps total chargement |1.03s|438ms|1.11s|424ms|327ms|
 | | | |
-| Nombre d'images | 0 | 33 |
-| Nombre de scripts | 10 | 37 |
+| Nombre d'images |0|0|0|0|0|
+| Nombre de scripts |10|10|10|10|10|
 
-### Conclusion
+### Todolist
 
-Todolist est globalement plus lent que notre application
+| Donnée | 1 | 2 | 3 | 4 | 5 |
+| --- | --- | --- | --- | --- | --- |
+| Nombre de requêtes |93|86|86|86|88|
+| Poids total |3.06Mo|2.98Mo|2.98Mo|2.98Mo|2.98Mo|
+| Poids transféré |1.20Mo|1.17Mo|1.17Mo|1.17Mo|1.17Mo|
+| Temps chargement DOM |1.65s|1.25s|1.16s|1.40s|1.22s|
+| Temps total chargement |4.92s|7.51s|6.83s|4.91s|5.78s|
+| | | |
+| Nombre d'images |33|32|32|32|34|
+| Nombre de scripts |37|37|37|37|37|
 
-#### Todolist
+## Comparaison
+### Todos
+#### +
 
- - L'application comporte des pubs, ce qui ralenti le chargement de la page
- - Le site possède également un grand nombre d'images, ce qui impacte les performances du site pour 2 raisons:
-	 - elles sont dans un format qui n'est pas le plus léger
-	 - elles ne sont pas toutes mises en cache
- - Todolist propose plus de fonctionnalités que notre application, ce qui complexifie le DOM (augmentant son temps de génération), et nécessite le chargement de plus de scipts:
-	 - tous les scripts ne sont pas minifiés
-	 - tous les scripts ne sont pas mis en caches
+ - Application plus rapide
+ - Aucune images
+ - Peu de scripts
 
-#### Todos
-Étant plus simple, notre application nécessite bien moins de fichiers et son DOM est donc moins complexe a générer. De plus, elle ne comporte aucune image.
+#### -
 
-Par contre, pour améliorer encore les performances de notre application, nous pourrions minifier les scripts qui ne  le sont pas encore à l'heure actuelle.
+ - Peu de fonctionnalités 
+ - Pas responsive
+
+### Todolist
+#### +
+
+ - Plus de fonctionnalités que notre application (rappels, tri, compte, ...)
+
+#### -
+
+ - Application plus lente
+ - Beaucoup d'images
+ - Plus de scripts
+ - Présence de pubs
+ - Pas responsive
+
+## Conclusion
+
+Les performances des 2 applications pourraient êtres améliorées:
+ - Minifier et mettre en cache les scripts qui ne le sont pas
+ - Mettre en cache les images qui ne le sont pas et les mettre dans un format plus léger comme .webp
