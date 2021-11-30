@@ -35,7 +35,6 @@
 ### Todos
 #### +
 
- - Application plus rapide
  - Aucune images
  - Peu de scripts
 
@@ -51,13 +50,14 @@
 
 #### -
 
- - Application plus lente
  - Beaucoup d'images
  - Plus de scripts
  - Présence de pubs
  - Pas responsive
 
 ## Conclusion
+
+Notre application est plus rapide que Todolist. En effet, Todolist comprend plus de fonctionnalités que notre application ce qui implique le chargement de plus de ressources (scripts et images) et charge un DOM plus complexe. De plus l'application propose des pubs, ce qui ralenti encore le chargement de l'application.
 
 Les performances des 2 applications pourraient êtres améliorées:
  - Minifier et mettre en cache les scripts qui ne le sont pas
